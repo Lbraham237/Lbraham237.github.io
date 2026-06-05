@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MVOGO Abraham — Portfolio IA & Data Science</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <p class="tag">Data Science · Machine Learning · Deep Learning</p>
+      <h1>MVOGO Abraham</h1>
+      <p class="subtitle">Étudiant M2 IA — IPSSI Lyon</p>
+      <div class="hero-links">
+        <a href="https://github.com/Lbraham237" target="_blank" class="btn btn-outline">GitHub</a>
+        <a href="mailto:abrahamvogo@gmail.com" class="btn btn-outline">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- PROJETS -->
+  <main class="container">
+    <h2 class="section-title">Projets</h2>
+
+    <article class="card">
+      <div class="card-header">
+        <span class="badge badge-ml">Machine Learning</span>
+        <span class="badge badge-dl">Deep Learning</span>
+        <span class="badge badge-deploy">Déployé</span>
+      </div>
+
+      <h3>🌱 Beans Disease Classifier</h3>
+      <p class="card-desc">
+        Détection automatique de maladies du haricot à partir d'une photo smartphone.
+        Comparaison d'une baseline ML classique à un CNN from scratch et au transfer
+        learning (MobileNetV2) — avec un dashboard interactif en production.
+      </p>
+
+      <div class="results">
+        <div class="result-item">
+          <span class="result-value">86.7%</span>
+          <span class="result-label">Accuracy</span>
+        </div>
+        <div class="result-item">
+          <span class="result-value">0.867</span>
+          <span class="result-label">F1 macro</span>
+        </div>
+        <div class="result-item">
+          <span class="result-value">3</span>
+          <span class="result-label">Modèles comparés</span>
+        </div>
+      </div>
+
+      <div class="stack">
+        <span class="chip">Python</span>
+        <span class="chip">TensorFlow</span>
+        <span class="chip">MobileNetV2</span>
+        <span class="chip">scikit-learn</span>
+        <span class="chip">ONNX</span>
+        <span class="chip">Streamlit</span>
+      </div>
+
+      <div class="card-gif">
+        <img src="beans_demo.gif" alt="Demo dashboard Beans Disease Classifier" />
+      </div>
+
+      <div class="card-actions">
+        <a href="https://beansprojet-cx7e3tuahngmv6oexwsust.streamlit.app/" target="_blank" class="btn btn-primary">→ Voir la démo live</a>
+        <a href="https://github.com/Lbraham237/Beans_Projet" target="_blank" class="btn btn-outline">Code source</a>
+      </div>
+    </article>
+
+  </main>
+
+  <footer>
+    <p>MVOGO Abraham · <a href="mailto:abrahamvogo@gmail.com">abrahamvogo@gmail.com</a></p>
+  </footer>
+
+</body>
+</html>
